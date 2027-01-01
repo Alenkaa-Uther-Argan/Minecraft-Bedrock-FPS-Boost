@@ -1,8 +1,29 @@
-# RRH Boost FPS V1.8
+<div align="center">
 
-Resource pack FPS boost untuk **Minecraft Bedrock Edition (1.20 – 26.x)** yang dirancang untuk memaksimalkan kestabilan FPS pada perangkat low-end hingga PvP kompetitif tanpa mengorbankan kejernihan gameplay.
+<h1>RRH Boost FPS</h1>
 
-**[Created by Uther Altara]**
+<img src="pack_icon.png" width="80" height="80" alt="RRH Boost FPS icon" />
+
+**Resource pack FPS boost untuk Minecraft Bedrock Edition (1.20 – 26.x) yang dirancang untuk HP low-end hingga PvP kompetitif tanpa mengorbankan kejernihan gameplay.**
+
+[![Latest Release](https://img.shields.io/github/v/release/Alenkaa-Uther-Argan/Minecraft-Bedrock-FPS-Boost?label=release&color=409566)](https://github.com/Alenkaa-Uther-Argan/Minecraft-Bedrock-FPS-Boost/releases/latest)
+![Minecraft Bedrock 1.20–26.x](https://img.shields.io/badge/Bedrock-1.20%20%E2%80%93%2026.x-278557?logo=minecraft&logoColor=white)
+![Subpacks 4 Levels](https://img.shields.io/badge/Subpacks-4%20Levels-512BD4)
+[![CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-e56b24)](LICENSE)
+<br />
+[![Total Downloads](https://img.shields.io/github/downloads/Alenkaa-Uther-Argan/Minecraft-Bedrock-FPS-Boost/total?color=1675d1)](https://github.com/Alenkaa-Uther-Argan/Minecraft-Bedrock-FPS-Boost/releases)
+[![Last Commit](https://img.shields.io/github/last-commit/Alenkaa-Uther-Argan/Minecraft-Bedrock-FPS-Boost/main?color=62b122)](https://github.com/Alenkaa-Uther-Argan/Minecraft-Bedrock-FPS-Boost/commits/main/)
+
+[![Download MCPACK](https://img.shields.io/badge/Download-MCPACK%20(267%20KB)-238636?logo=minecraft&logoColor=white)](https://github.com/Alenkaa-Uther-Argan/Minecraft-Bedrock-FPS-Boost/releases/latest)
+[![Changelog V1.8](https://img.shields.io/badge/Changelog-V1.8-0969da)](CHANGELOG.md)
+[![4 Level Subpack](https://img.shields.io/badge/Subpacks-Lite%20%E2%86%92%20Ultra-6f42c1)](#4-pilihan-level-subpack)
+[![Build & Validasi](https://img.shields.io/badge/Build-Python%203-00897b?logo=python&logoColor=white)](#build--validasi-dari-source)
+
+[Fitur Utama](#fitur-utama) · [4 Level Subpack](#4-pilihan-level-subpack) · [Cara Pemasangan](#cara-pemasangan) · [Build & Validasi](#build--validasi-dari-source) · [Changelog](CHANGELOG.md) · [Lisensi](#lisensi)
+
+</div>
+
+> **Created by [@Alenkaa-Uther-Argan](https://github.com/Alenkaa-Uther-Argan) (Uther Altara)** — kompatibel dengan **Minecraft Bedrock 1.20 – 26.x (`v1.26.70`)** serta ramah perangkat low-RAM (`memory_tier: 1` di semua level).
 
 ---
 
