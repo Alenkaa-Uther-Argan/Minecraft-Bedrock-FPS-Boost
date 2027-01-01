@@ -67,3 +67,14 @@ python scripts/build_mcpack.py
 ## Changelog
 
 Lihat [CHANGELOG.md](CHANGELOG.md) untuk daftar lengkap perbaikan bug dan pembaruan di setiap versi.
+
+---
+
+## Lisensi
+
+Proyek ini dilisensikan di bawah **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE)**.
+
+- **Attribution (BY):** Wajib mencantumkan kredit kepada **Uther Altara (Alenkaa-Uther-Argan)** beserta tautan ke repository ini.
+- **NonCommercial (NC):** Tidak boleh digunakan untuk tujuan komersial (termasuk dijual ulang atau diunggah ke situs monetisasi tanpa izin).
+- **ShareAlike (SA):** Jika Anda memodifikasi atau membuat turunan dari pack ini, hasilnya wajib didistribusikan dengan lisensi yang sama (**CC BY-NC-SA 4.0**).
+
