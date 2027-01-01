@@ -1,0 +1,51 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "RRH Boost FPS V1.8",
+    "description": "Resource pack FPS boost untuk Minecraft Bedrock (1.20–26.x): 169 partikel vanilla dinonaktifkan bertahap per level, Wind Charge Ring (alpha blend halus), no vignette/paper doll, fog dekat Overworld/End/Nether + no volumetric fog (Vibrant Visuals), freeze 83 flipbook aktif (path fixed), UI Smoked Charcoal + nineslice lengkap, Fast Leaves (termasuk Poplar), render controller Bogged/Stray/Warden & XP Orb fixed, serta memory_tier ramah HP kentang.\n[Created by §aUther§r §cAltara§r | Updated V1.8]",
+    "uuid": "e52f5ed4-ac1f-459e-ab05-75f4c39a4159",
+    "version": [
+      1,
+      8,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "00db3780-ee39-4286-9ece-f66225d701f9",
+      "version": [
+        1,
+        8,
+        0
+      ]
+    }
+  ],
+  "subpacks": [
+    {
+      "folder_name": "level_1_lite",
+      "name": "Level 1 (Kiri): Lite — Fog Ringan + No Vignette + UI Charcoal + 0 Partikel Berat & Daun + Wind Ring",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "level_2_pvp",
+      "name": "Level 2: PvP Clean — + No Paper Doll + Hide Overlay Bogged/Stray/Warden + Ultra-Low Fire + 0 Partikel PvP",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "level_3_max_on",
+      "name": "Level 3: Max FPS — + Fog Dekat + No Volumetric Fog + Freeze 83 Flipbook + Fast Leaves + No Glint/Awan/XP",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "level_4_ultra_right",
+      "name": "Level 4 (Kanan): Ultra FPS — Semua L3 + Fog Ekstrem + Hide Bat + Hide Lingering Potion & Dragon Breath",
+      "memory_tier": 1
+    }
+  ]
+}

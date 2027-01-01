@@ -1,0 +1,39 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "random.orb": {
+      "category": "player",
+      "max_distance": 6.0,
+      "subtitle": "subtitles.entity.experience_orb.pickup",
+      "sounds": [
+        {
+          "name": "sounds/random/orb",
+          "volume": 0.25,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "tile.piston.in": {
+      "category": "block",
+      "max_distance": 8.0,
+      "subtitle": "subtitles.block.piston.move",
+      "sounds": [
+        {
+          "name": "sounds/tile/piston/in",
+          "volume": 0.25
+        }
+      ]
+    },
+    "tile.piston.out": {
+      "category": "block",
+      "max_distance": 8.0,
+      "subtitle": "subtitles.block.piston.move",
+      "sounds": [
+        {
+          "name": "sounds/tile/piston/out",
+          "volume": 0.25
+        }
+      ]
+    }
+  }
+}
